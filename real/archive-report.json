@@ -1,0 +1,424 @@
+{
+  "checkedAt": "2026-12-12T15:07:21.826Z",
+  "sources": [
+    {
+      "key": "lotba",
+      "available": true,
+      "records": 790,
+      "error": ""
+    },
+    {
+      "key": "ijan",
+      "available": false,
+      "records": 0,
+      "error": "IJAN no entregó extractos legibles"
+    },
+    {
+      "key": "salta-jujuy",
+      "available": true,
+      "records": 18,
+      "error": ""
+    },
+    {
+      "key": "corrientes",
+      "available": true,
+      "records": 2,
+      "error": ""
+    },
+    {
+      "key": "catamarca",
+      "available": true,
+      "records": 2,
+      "error": ""
+    },
+    {
+      "key": "rio-negro",
+      "available": true,
+      "records": 2,
+      "error": ""
+    },
+    {
+      "key": "santa-cruz",
+      "available": true,
+      "records": 1,
+      "error": ""
+    },
+    {
+      "key": "santiago",
+      "available": true,
+      "records": 1,
+      "error": ""
+    },
+    {
+      "key": "la-pampa",
+      "available": true,
+      "records": 0,
+      "error": ""
+    },
+    {
+      "key": "dnlq",
+      "available": true,
+      "records": 1,
+      "error": ""
+    },
+    {
+      "key": "gba",
+      "available": true,
+      "records": 1,
+      "error": ""
+    },
+    {
+      "key": "chaco",
+      "available": false,
+      "records": 0,
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "key": "san-luis",
+      "available": true,
+      "records": 1,
+      "error": ""
+    },
+    {
+      "key": "san-juan",
+      "available": true,
+      "records": 3,
+      "error": ""
+    },
+    {
+      "key": "misiones",
+      "available": true,
+      "records": 5,
+      "error": ""
+    },
+    {
+      "key": "tucuman",
+      "available": true,
+      "records": 6,
+      "error": ""
+    },
+    {
+      "key": "iafas",
+      "available": true,
+      "records": 29,
+      "error": ""
+    },
+    {
+      "key": "formosa",
+      "available": true,
+      "records": 18,
+      "error": ""
+    },
+    {
+      "key": "official-images",
+      "available": true,
+      "records": 36,
+      "error": ""
+    },
+    {
+      "key": "corrientes-history",
+      "available": true,
+      "records": 12,
+      "skipped": 23,
+      "missing": [
+        "2026-12-08",
+        "2026-12-06",
+        "2026-11-29",
+        "2026-11-22",
+        "2026-11-15"
+      ],
+      "errors": []
+    },
+    {
+      "key": "catamarca-history",
+      "available": true,
+      "records": 7,
+      "skipped": 21,
+      "missing": [
+        "2026-12-08",
+        "2026-12-07",
+        "2026-12-06",
+        "2026-11-29",
+        "2026-11-23",
+        "2026-11-22",
+        "2026-11-15"
+      ],
+      "errors": []
+    },
+    {
+      "key": "rio-negro-history",
+      "available": true,
+      "records": 12,
+      "skipped": 23,
+      "missing": [
+        "2026-12-08",
+        "2026-12-06",
+        "2026-11-29",
+        "2026-11-22",
+        "2026-11-15"
+      ],
+      "errors": []
+    },
+    {
+      "key": "santa-cruz-history",
+      "available": true,
+      "records": 7,
+      "skipped": 11,
+      "missing": [
+        "2026-12-12",
+        "2026-12-08",
+        "2026-12-07",
+        "2026-12-06",
+        "2026-12-05",
+        "2026-11-29",
+        "2026-11-28",
+        "2026-11-23",
+        "2026-11-22",
+        "2026-11-21",
+        "2026-11-15",
+        "2026-11-14"
+      ],
+      "errors": []
+    },
+    {
+      "key": "santiago-history",
+      "available": true,
+      "records": 6,
+      "skipped": 23,
+      "missing": [
+        "2026-12-08",
+        "2026-12-06",
+        "2026-11-29",
+        "2026-11-22",
+        "2026-11-15"
+      ],
+      "errors": []
+    },
+    {
+      "key": "la-pampa-history",
+      "available": true,
+      "records": 30,
+      "skipped": 23,
+      "missing": [
+        "2026-12-12",
+        "2026-12-08",
+        "2026-12-06",
+        "2026-11-29",
+        "2026-11-22",
+        "2026-11-15"
+      ],
+      "errors": []
+    },
+    {
+      "key": "san-luis-history",
+      "available": true,
+      "records": 6,
+      "skipped": 23,
+      "missing": [
+        "2026-12-08",
+        "2026-12-06",
+        "2026-11-29",
+        "2026-11-22",
+        "2026-11-15"
+      ],
+      "errors": []
+    },
+    {
+      "key": "tucuman-history",
+      "available": true,
+      "records": 6,
+      "skipped": 23,
+      "missing": [
+        "2026-12-08",
+        "2026-12-06",
+        "2026-11-29",
+        "2026-11-22",
+        "2026-11-15"
+      ],
+      "errors": []
+    },
+    {
+      "key": "chubut-images",
+      "available": true,
+      "records": 1,
+      "held": []
+    },
+    {
+      "key": "rioja-images",
+      "available": true,
+      "records": 0,
+      "held": [
+        {
+          "date": "2026-12-11",
+          "session": "Nocturna",
+          "url": "https://ajalar.com.ar/sitio/wp-content/uploads/2026/12/IMG-20261210-WA0126.jpg",
+          "reason": "La fecha de la imagen no coincide con su publicación."
+        },
+        {
+          "date": "2026-12-11",
+          "session": "Tarde",
+          "url": "https://ajalar.com.ar/sitio/wp-content/uploads/2026/12/IMG-20261210-WA0124.jpg",
+          "reason": "La fecha de la imagen no coincide con su publicación."
+        },
+        {
+          "date": "2026-12-10",
+          "session": "Primera",
+          "url": "https://ajalar.com.ar/sitio/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-12.21.16.jpeg",
+          "reason": "La fecha de la imagen no coincide con su publicación."
+        },
+        {
+          "date": "2026-12-09",
+          "session": "Vespertina",
+          "url": "https://ajalar.com.ar/sitio/wp-content/uploads/2026/12/vespertina0912.jpg",
+          "reason": "Los dos motores no confirman el puesto 1"
+        },
+        {
+          "date": "2026-11-28",
+          "session": "Vespertina",
+          "url": "https://ajalar.com.ar/sitio/wp-content/uploads/2026/11/vespertina2811.jpg",
+          "reason": "Los dos motores no confirman el puesto 4"
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "Ciudad": {
+      "records": 205,
+      "days": 42,
+      "firstDate": "2026-10-24",
+      "lastDate": "2026-12-12"
+    },
+    "Buenos Aires": {
+      "records": 205,
+      "days": 42,
+      "firstDate": "2026-10-24",
+      "lastDate": "2026-12-12"
+    },
+    "Córdoba": {
+      "records": 222,
+      "days": 42,
+      "firstDate": "2026-10-24",
+      "lastDate": "2026-12-12"
+    },
+    "Santa Fe": {
+      "records": 205,
+      "days": 42,
+      "firstDate": "2026-10-24",
+      "lastDate": "2026-12-12"
+    },
+    "Entre Ríos": {
+      "records": 224,
+      "days": 43,
+      "firstDate": "2026-10-24",
+      "lastDate": "2026-12-12"
+    },
+    "Mendoza": {
+      "records": 205,
+      "days": 42,
+      "firstDate": "2026-10-24",
+      "lastDate": "2026-12-12"
+    },
+    "Corrientes": {
+      "records": 201,
+      "days": 41,
+      "firstDate": "2026-10-26",
+      "lastDate": "2026-12-12"
+    },
+    "Catamarca": {
+      "records": 167,
+      "days": 34,
+      "firstDate": "2026-10-30",
+      "lastDate": "2026-12-12"
+    },
+    "Río Negro": {
+      "records": 181,
+      "days": 37,
+      "firstDate": "2026-10-30",
+      "lastDate": "2026-12-12"
+    },
+    "Neuquén": {
+      "records": 181,
+      "days": 37,
+      "firstDate": "2026-10-30",
+      "lastDate": "2026-12-12"
+    },
+    "Formosa": {
+      "records": 109,
+      "days": 19,
+      "firstDate": "2026-11-20",
+      "lastDate": "2026-12-12"
+    },
+    "Chubut": {
+      "records": 65,
+      "days": 16,
+      "firstDate": "2026-11-24",
+      "lastDate": "2026-12-12"
+    },
+    "Chaco": {
+      "records": 201,
+      "days": 41,
+      "firstDate": "2026-10-26",
+      "lastDate": "2026-12-12"
+    },
+    "San Luis": {
+      "records": 181,
+      "days": 37,
+      "firstDate": "2026-10-30",
+      "lastDate": "2026-12-12"
+    },
+    "Misiones": {
+      "records": 83,
+      "days": 19,
+      "firstDate": "2026-11-20",
+      "lastDate": "2026-12-12"
+    },
+    "Santiago del Estero": {
+      "records": 166,
+      "days": 34,
+      "firstDate": "2026-11-03",
+      "lastDate": "2026-12-12"
+    },
+    "Tucumán": {
+      "records": 196,
+      "days": 40,
+      "firstDate": "2026-10-26",
+      "lastDate": "2026-12-12"
+    },
+    "La Rioja": {
+      "records": 81,
+      "days": 20,
+      "firstDate": "2026-11-17",
+      "lastDate": "2026-12-11"
+    },
+    "Santa Cruz": {
+      "records": 100,
+      "days": 31,
+      "firstDate": "2026-10-26",
+      "lastDate": "2026-12-11"
+    },
+    "Salta": {
+      "records": 51,
+      "days": 11,
+      "firstDate": "2026-12-01",
+      "lastDate": "2026-12-11"
+    },
+    "Jujuy": {
+      "records": 37,
+      "days": 10,
+      "firstDate": "2026-12-01",
+      "lastDate": "2026-12-11"
+    },
+    "San Juan": {
+      "records": 51,
+      "days": 17,
+      "firstDate": "2026-11-21",
+      "lastDate": "2026-12-11"
+    },
+    "Montevideo": {
+      "records": 74,
+      "days": 41,
+      "firstDate": "2026-10-24",
+      "lastDate": "2026-12-11"
+    }
+  }
+}
